@@ -1,0 +1,11 @@
+{
+  "name": "stofi-plugins",
+  "description": "Personal Claude Code plugins",
+  "plugins": [
+    {
+      "name": "claude-status-tracker",
+      "description": "Track Claude Code activity to SQLite",
+      "source": "https://github.com/stofi/claude-status-tracker"
+    }
+  ]
+}
