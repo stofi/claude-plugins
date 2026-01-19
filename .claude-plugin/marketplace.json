@@ -1,11 +1,25 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "stofi-plugins",
   "description": "Personal Claude Code plugins",
+  "owner": {
+    "name": "Kryštof Rainisch",
+    "email": "stofi@users.noreply.github.com"
+  },
   "plugins": [
     {
       "name": "claude-status-tracker",
       "description": "Track Claude Code activity to SQLite",
-      "source": "https://github.com/stofi/claude-status-tracker"
+      "author": {
+        "name": "Kryštof Rainisch",
+        "email": "stofi@users.noreply.github.com"
+      },
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stofi/claude-status-tracker.git"
+      },
+      "homepage": "https://github.com/stofi/claude-status-tracker"
     }
   ]
 }
